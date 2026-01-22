@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Therapy Rex Project Timeline</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fafafa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a202c;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: #718096;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 40px;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #e2e8f0;
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 40px;
+        }
+        
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -46px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #4c51bf;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #4c51bf;
+        }
+        
+        .timeline-date {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #4c51bf;
+            margin-bottom: 5px;
+        }
+        
+        .timeline-day {
+            font-size: 0.9rem;
+            color: #718096;
+            margin-bottom: 15px;
+        }
+        
+        .timeline-card {
+            background: white;
+            border-radius: 10px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .timeline-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 16px;
+        }
+        
+        .features {
+            list-style: none;
+        }
+        
+        .feature {
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f1f1;
+            display: flex;
+            align-items: center;
+        }
+        
+        .feature:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-icon {
+            color: #48bb78;
+            margin-right: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .feature-text {
+            color: #4a5568;
+        }
+        
+        .highlight-card {
+            border-left: 4px solid #ed8936;
+        }
+        
+        .highlight-card .card-title {
+            color: #dd6b20;
+        }
+        
+        .highlight-item::before {
+            background: #ed8936;
+            box-shadow: 0 0 0 3px #ed8936;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .timeline {
+                padding-left: 30px;
+            }
+            
+            .timeline-item::before {
+                left: -36px;
+            }
+            
+            .timeline-card {
+                padding: 20px;
+            }
+            
+            .card-title {
+                font-size: 1.2rem;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #e2e8f0;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Project Timeline of Therapy Rex</h1>
+        </header>
+        
+        <div class="timeline">
+            
+            <!-- January 23, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">23 Jan 2026</div>
+                <div class="timeline-day">Friday</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Client Functionalities</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Connections</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Matches</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Saved Therapists</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- January 28, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">28 Jan 2026</div>
+                <div class="timeline-day">Wednesday</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Client Experience</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Client Profile</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Dashboard</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Chat</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- February 6, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">6 Feb 2026</div>
+                <div class="timeline-day">Thursday</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Therapist/Organization Onboarding</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Therapist sign-up flow update</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Invite team members</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Therapist view on client side</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- February 13, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">13 Feb 2026</div>
+                <div class="timeline-day">Thursday</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Organization Management</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Therapist management (organization)</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Client transfer within organization</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Multi-therapist organization in profile</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- February 20, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">20 Feb 2026</div>
+                <div class="timeline-day">Thursday</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Therapist/Organization Analytics</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Therapy analytics</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Organization analytics</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Organization profile</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Therapist profile</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- February 24, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">24 Feb 2026</div>
+                <div class="timeline-day">Monday</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Admin Functionalities and Dashboard</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Admin analytics</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Admin approval / licensing for therapists</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- February 20-24, 2026 -->
+            <div class="timeline-item highlight-item">
+                <div class="timeline-date">20-24 Feb 2026</div>
+                <div class="timeline-day">Preparation Week</div>
+                <div class="timeline-card highlight-card">
+                    <h2 class="card-title">Go Live</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Full app go-live readiness</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Final testing and optimization</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Deployment preparation</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- February 25 - March 1, 2026 -->
+            <div class="timeline-item">
+                <div class="timeline-date">25 Feb - 1 Mar 2026</div>
+                <div class="timeline-day">Post-Launch</div>
+                <div class="timeline-card">
+                    <h2 class="card-title">Spanish Language</h2>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Spanish language support</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Bilingual interface implementation</span>
+                        </li>
+                        <li class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Localization testing</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+        
+        <footer>
+            <p> All dates are projected and may be adjusted based on development progress. </p>
+        </footer>
+    </div>
+
+    <script>
+        // Simple animation for timeline items
+        document.addEventListener('DOMContentLoaded', function() {
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            
+            // Set up intersection observer
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Set initial state and observe each item
+            timelineItems.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+</body>
+</html>
